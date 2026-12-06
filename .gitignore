@@ -1,0 +1,5 @@
+.tools/
+runs/
+.DS_Store
+.env
+/first-cua
