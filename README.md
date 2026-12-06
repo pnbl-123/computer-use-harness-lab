@@ -4,6 +4,8 @@
 
 Đây là POC chỉ điều khiển trình duyệt. Chương trình mở một hồ sơ trình duyệt mới và thao tác trong cửa sổ đó; nó không điều khiển desktop hay sandbox toàn bộ hệ điều hành. Agent không có công cụ mở các trang bên ngoài tùy ý; trình duyệt được trỏ đến trang playground cục bộ.
 
+Các nguyên tắc làm việc với AI agents được ghi trong [AGENTS.md](AGENTS.md).
+
 ## Quản lý các bản mẫu
 
 - `main` chứa bản mẫu mới nhất đã hoàn thành và kiểm chứng ở phạm vi của nó.
